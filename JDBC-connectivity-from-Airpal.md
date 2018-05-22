@@ -1,1 +1,1 @@
-Has anyone written any code that connects to PrestoDB (or any other  database) over JDBC? If so where can I find it?
+Has anyone written any code for Airpal that connects to PrestoDB (or any other  database) over JDBC? If so where can I find it?
